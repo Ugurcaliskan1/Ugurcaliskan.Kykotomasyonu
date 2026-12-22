@@ -1,0 +1,12 @@
+bin/
+*.class
+*.log
+*.err
+*.pid
+*.zip
+app.properties
+stop.ini
+kurulum.sql
+veri/
+.metadata/
+images/urun-*
